@@ -86,7 +86,7 @@ def mostrar_splash():
     splash.configure(bg="white")
 
     try:
-        logo = Image.open(r"C:\Users\Derito\Desktop\proyecto_PPY\Logo_Coworking.png") #Cambiar la ruta, para el logo principal
+        logo = Image.open(r"C:\Users\Derito\Desktop\proyecto_PPY\CATWORKING_logo.png") #Cambiar la ruta, para el logo principal
         max_ancho, max_alto = 400, 300
         ancho, alto = logo.size
         escala = min(max_ancho / ancho, max_alto / alto, 1)
