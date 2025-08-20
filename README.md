@@ -1,3 +1,4 @@
+CATWORKING
 En la actualidad, el trabajo remoto, freelance y el estudio independiente han dado paso al auge de los espacios de coworking, lugares diseñados para fomentar la productividad, la flexibilidad y la colaboración. 
 
 El proyecto Smart Coworking System nace como una solución tecnológica integral para la gestión eficiente de espacios de trabajo compartido. A través de una matriz lógica de puestos (organizados en filas y columnas), sensores de disponibilidad y un sistema de reserva e identificación automatizado, se busca brindar una experiencia moderna, cómoda y personalizada tanto para usuarios como para administradores.
