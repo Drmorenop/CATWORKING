@@ -208,19 +208,20 @@ def abrir_ventanas():
     ventana_usuario.title("Cliente - Selección de PC")
     ventana_admin = tk.Toplevel(ventana_principal)
     ventana_admin.title("Administración")
+    ventana_admin.configure(bg="gray") #CAMBIO DE COLOR PARA EL ADMINISTRADOR
 
     marco_usuario = tk.Frame(ventana_usuario)
     marco_usuario.pack(padx=10, pady=10)
-    marco_admin = tk.Frame(ventana_admin)
+    marco_admin = tk.Frame(ventana_admin, bg="gray") #CAMBIO DE COLOR PARA EL ADMINISTRADOR
     marco_admin.pack(padx=10, pady=10)
 
     for f in range(filas):
         for c in range(columnas):
             boton_usuario = tk.Button(marco_usuario, text=lista_pcs[f][c], width=12, height=4, bg="green", font=("Arial", 16, "bold"))
             boton_usuario.grid(row=f, column=c, padx=5, pady=5)
-
-            boton_admin = tk.Button(marco_admin, text=lista_pcs[f][c], width=12, height=4, bg="green", state="disabled", font=("Arial", 16, "bold"))
-            boton_admin.grid(row=f, column=c, padx=5, pady=5)
+            # Cambio de color en las letras del boton del administrador, cambio con fg
+            boton_admin = tk.Button(marco_admin, text=lista_pcs[f][c], width=12, height=4, bg="green", fg = "black", font=("Arial", 16, "bold"), command=lambda: None)
+            boton_admin.grid(row=f, column=c, padx=5, pady=5)                                         #state="disabled  ---> opcional si no quieres que sea clicleable remplaza por el fg
 
             boton_usuario.config(command=lambda ff=f, cc=c, bu=boton_usuario, ba=boton_admin: reservar_pc(ff, cc, bu, ba))
 
